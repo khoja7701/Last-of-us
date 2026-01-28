@@ -1,0 +1,880 @@
+﻿<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="The Last of Us - Naughty Dog tomonidan yaratilgan post-apokaliptik sarguzasht o'yini. Joel va Ellie hikoyasi.">
+    <title>The Last of Us | Rasmiy O'yin Sayti</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-text">THE LAST OF US</span>
+            </a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Bosh Sahifa</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">O'yin Haqida</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#characters" class="nav-link">Qahramonlar</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery" class="nav-link">Galereya</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#videos" class="nav-link">Videolar</a>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <!-- YouTube Video Background -->
+            <div class="video-container">
+                <iframe id="hero-video"
+                    src="https://www.youtube.com/embed/XE5xZSd-lzk?autoplay=1&mute=1&loop=1&playlist=XE5xZSd-lzk&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&vq=hd1080&hd=1&quality=highres"
+                    frameborder="0" allow="autoplay; encrypted-media" allowfullscreen title="The Last of Us Gameplay">
+                </iframe>
+            </div>
+            <img src="hero_background_1769623470604.png" alt="Post-apocalyptic city"
+                class="hero-bg-image hero-fallback">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">NAUGHTY DOG</div>
+            <h1 class="hero-title">
+                <span class="title-line">THE LAST</span>
+                <span class="title-line accent">OF US</span>
+            </h1>
+            <p class="hero-description">
+                Yashash uchun kurash. Insoniyat uchun umid. Joel va Ellie hikoyasiga qo'shiling
+                va post-apokaliptik dunyoda omon qolish uchun sarguzashtga chiqing.
+            </p>
+            <div class="hero-buttons">
+                <a href="#characters" class="btn btn-primary">
+                    <span>Qahramonlarni Ko'rish</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#about" class="btn btn-secondary">
+                    <span>Ko'proq Bilish</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Pastga aylantiring</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">O'YIN HAQIDA</span>
+                <h2 class="section-title">Epik Sarguzasht</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <h3 class="about-heading">Dunyo Oxiri Emas, Yangi Boshlanish</h3>
+                    <p class="about-text">
+                        <strong>The Last of Us</strong> — bu Naughty Dog tomonidan ishlab chiqilgan va
+                        Sony Computer Entertainment tomonidan nashr etilgan action-adventure video o'yini.
+                        O'yin 2013-yilda PlayStation 3 uchun chiqarilgan va keyinchalik PlayStation 4 va
+                        PlayStation 5 uchun qayta ishlab chiqilgan.
+                    </p>
+                    <p class="about-text">
+                        Hikoya 2033-yilda, Cordyceps fungi pandemiyasi tufayli sivilizatsiya qulagandan
+                        20 yil o'tgach sodir bo'ladi. Asosiy qahramonlar — kontrabandachi Joel va o'smir
+                        qiz Ellie — AQSh bo'ylab xavfli sayohatga chiqishadi.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">Mukofotlar</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">17M+</span>
+                            <span class="stat-label">Sotilgan Nusxalar</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10/10</span>
+                            <span class="stat-label">IGN Bahosi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="visual-card">
+                        <img src="joel_character_1769623495799.png" alt="Joel" class="visual-image">
+                        <div class="visual-glow"></div>
+                    </div>
+                    <div class="visual-card overlay">
+                        <img src="ellie_character_1769623524566.png" alt="Ellie" class="visual-image">
+                        <div class="visual-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Characters Section -->
+    <section class="characters" id="characters">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">QAHRAMONLAR</span>
+                <h2 class="section-title">O'yinchilar</h2>
+                <p class="section-description">
+                    The Last of Us dunyosidagi barcha asosiy qahramonlar bilan tanishing
+                </p>
+            </div>
+            <div class="characters-grid">
+                <!-- Joel -->
+                <div class="character-card" data-character="joel">
+                    <div class="card-image">
+                        <img src="joel_character_1769623495799.png" alt="Joel">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Joel Miller</h3>
+                        <span class="card-role">Asosiy Qahramon</span>
+                        <p class="card-bio">
+                            Tajribali kontrabandachi va Ellie'ning himoyachisi.
+                            Pandemiya boshlanishida qizini yo'qotgan va bu uning hayotini
+                            butunlay o'zgartirgan.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Kuchli</span>
+                            <span class="tag">Tajribali</span>
+                            <span class="tag">Himoyachi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ellie -->
+                <div class="character-card" data-character="ellie">
+                    <div class="card-image">
+                        <img src="ellie_character_1769623524566.png" alt="Ellie">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Ellie Williams</h3>
+                        <span class="card-role">Asosiy Qahramon</span>
+                        <p class="card-bio">
+                            14 yoshli qiz, infektsiyaga immunitetga ega.
+                            Jasoratli va aqlli, u insoniyat uchun yagona umid
+                            bo'lishi mumkin.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Immun</span>
+                            <span class="tag">Jasoratli</span>
+                            <span class="tag">Aqlli</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tess -->
+                <div class="character-card" data-character="tess">
+                    <div class="card-image">
+                        <img src="tess_character_1769623557023.png" alt="Tess">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Tess</h3>
+                        <span class="card-role">Kontrabandachi</span>
+                        <p class="card-bio">
+                            Joel'ning sherigi va eng yaqin do'sti.
+                            Qattiq va tajribali ayol, u Boston karantinida
+                            yashab qolish uchun kurashadi.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Qattiq</span>
+                            <span class="tag">Sadoqatli</span>
+                            <span class="tag">Aqlli</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Marlene -->
+                <div class="character-card" data-character="marlene">
+                    <div class="card-image">
+                        <img src="marlene_character_1769623591714.png" alt="Marlene">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Marlene</h3>
+                        <span class="card-role">Fireflies Lideri</span>
+                        <p class="card-bio">
+                            Fireflies qarshilik guruhining rahbari.
+                            U insoniyatni qutqarish uchun vaksina topishga
+                            bag'ishlangan.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Lider</span>
+                            <span class="tag">Qarorli</span>
+                            <span class="tag">Idealist</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bill -->
+                <div class="character-card" data-character="bill">
+                    <div class="card-image">
+                        <img src="bill_character_1769623622794.png" alt="Bill">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Bill</h3>
+                        <span class="card-role">Yashirin Kurashchi</span>
+                        <p class="card-bio">
+                            Paranoid va yolg'iz yashovchi, lekin juda mohir
+                            hunarmand. O'zining mustahkamlangan shaharchasida
+                            yashaydi va Joel'ga qarz.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Hunarmand</span>
+                            <span class="tag">Paranoid</span>
+                            <span class="tag">Mohir</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Henry -->
+                <div class="character-card" data-character="henry">
+                    <div class="card-image">
+                        <img src="henry_character_1769623657796.png" alt="Henry">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Henry</h3>
+                        <span class="card-role">Himoyachi Aka</span>
+                        <p class="card-bio">
+                            Sam'ning katta akasi va uni himoya qilish uchun
+                            hamma narsani qilishga tayyor. Pittsburgh'da
+                            Joel va Ellie bilan uchrashadi.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Himoyachi</span>
+                            <span class="tag">Sadoqatli</span>
+                            <span class="tag">Jasur</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sam -->
+                <div class="character-card" data-character="sam">
+                    <div class="card-image">
+                        <img src="sam_character_1769623687731.png" alt="Sam">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Sam</h3>
+                        <span class="card-role">Yosh Kurashchi</span>
+                        <p class="card-bio">
+                            Henry'ning 13 yoshli ukasi. Ellie bilan tezda
+                            do'stlashadi va ular birgalikda o'ynashadi.
+                            Begunoh va xushchaqchaq bola.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Yosh</span>
+                            <span class="tag">Begunoh</span>
+                            <span class="tag">Do'stona</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- David -->
+                <div class="character-card" data-character="david">
+                    <div class="card-image">
+                        <img src="david_character_1769623713583.png" alt="David">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">David</h3>
+                        <span class="card-role">Xavfli Dushman</span>
+                        <p class="card-bio">
+                            Qishloq rahbari va kannibal guruh boshlig'i.
+                            Tashqi tomondan xushmuomala, lekin ichki dunyosi
+                            qorong'u va xavfli.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Xavfli</span>
+                            <span class="tag">Manipulyator</span>
+                            <span class="tag">Antagonist</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tommy -->
+                <div class="character-card" data-character="tommy">
+                    <div class="card-image">
+                        <img src="tommy_character_1769624568572.png" alt="Tommy">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Tommy Miller</h3>
+                        <span class="card-role">Joel'ning Ukasi</span>
+                        <p class="card-bio">
+                            Joel'ning kichik ukasi va sobiq Firefly a'zosi.
+                            Jackson shaharchasida joylashgan va xavfsiz
+                            jamoa qurgan.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Sadoqatli</span>
+                            <span class="tag">Jasur</span>
+                            <span class="tag">Lider</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Part II Section Header -->
+            <div class="section-header center part2-header">
+                <span class="section-tag">THE LAST OF US PART II</span>
+                <h2 class="section-title">Ikkinchi Qism Qahramonlari</h2>
+                <p class="section-description">
+                    2020-yilda chiqarilgan ikkinchi qism qahramonlari
+                </p>
+            </div>
+            <div class="characters-grid">
+                <!-- Abby -->
+                <div class="character-card" data-character="abby">
+                    <div class="card-image">
+                        <img src="abby_character_1769624478581.png" alt="Abby">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Abby Anderson</h3>
+                        <span class="card-role">WLF Jangchisi</span>
+                        <p class="card-bio">
+                            Kuchli va qat'iyatli WLF jangchisi.
+                            O'z maqsadiga erishish uchun hech narsadan
+                            qaytmaydi.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Kuchli</span>
+                            <span class="tag">Qat'iyatli</span>
+                            <span class="tag">Murakkab</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dina -->
+                <div class="character-card" data-character="dina">
+                    <div class="card-image">
+                        <img src="dina_character_1769624516581.png" alt="Dina">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Dina</h3>
+                        <span class="card-role">Ellie'ning Sherigi</span>
+                        <p class="card-bio">
+                            Ellie'ning eng yaqin do'sti va sevgilisi.
+                            Jackson jamoacining a'zosi va mohir jangchi.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Sadoqatli</span>
+                            <span class="tag">Jasur</span>
+                            <span class="tag">Sevimli</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jesse -->
+                <div class="character-card" data-character="jesse">
+                    <div class="card-image">
+                        <img src="jesse_character_1769624541905.png" alt="Jesse">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Jesse</h3>
+                        <span class="card-role">Jackson Patrul</span>
+                        <p class="card-bio">
+                            Jackson patrul guruhi a'zosi.
+                            Ishonchli va kuchli do'st,
+                            doim yordam berishga tayyor.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Ishonchli</span>
+                            <span class="tag">Kuchli</span>
+                            <span class="tag">Do'st</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Owen -->
+                <div class="character-card" data-character="owen">
+                    <div class="card-image">
+                        <img src="owen_character_1769624595640.png" alt="Owen">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Owen Moore</h3>
+                        <span class="card-role">WLF A'zosi</span>
+                        <p class="card-bio">
+                            Abby'ning sobiq sevgilisi va WLF askari.
+                            O'z yo'lini qidirayotgan odam.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Xayolparast</span>
+                            <span class="tag">Murakkab</span>
+                            <span class="tag">Shubhali</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Manny -->
+                <div class="character-card" data-character="manny">
+                    <div class="card-image">
+                        <img src="manny_character_1769624620290.png" alt="Manny">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Manny Alvarez</h3>
+                        <span class="card-role">WLF Askari</span>
+                        <p class="card-bio">
+                            Abby'ning eng yaqin do'sti va WLF jangchisi.
+                            Xushchaqchaq va do'stona.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Do'stona</span>
+                            <span class="tag">Kulgili</span>
+                            <span class="tag">Jangchi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lev -->
+                <div class="character-card" data-character="lev">
+                    <div class="card-image">
+                        <img src="lev_character_1769624682868.png" alt="Lev">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Lev</h3>
+                        <span class="card-role">Seraphite Qochqini</span>
+                        <p class="card-bio">
+                            Seraphite qabilasidan qochgan yosh o'g'il.
+                            Jasur va mohir kamonchi.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Jasur</span>
+                            <span class="tag">Mohir</span>
+                            <span class="tag">Begunoh</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Yara -->
+                <div class="character-card" data-character="yara">
+                    <div class="card-image">
+                        <img src="yara_character_1769624708259.png" alt="Yara">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-name">Yara</h3>
+                        <span class="card-role">Lev'ning Opasi</span>
+                        <p class="card-bio">
+                            Lev'ning katta opasi va himoyachisi.
+                            Ukasini himoya qilish uchun kurashadi.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Himoyachi</span>
+                            <span class="tag">Kuchli</span>
+                            <span class="tag">Fidoyi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">GALEREYA</span>
+                <h2 class="section-title">O'yin Lavhalari</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="hero_background_1769623470604.png" alt="Post-apocalyptic city">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Buzilgan Dunyo</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="joel_character_1769623495799.png" alt="Joel">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Joel Miller</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="ellie_character_1769623524566.png" alt="Ellie">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Ellie Williams</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="abby_character_1769624478581.png" alt="Abby">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Abby Anderson</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="tess_character_1769623557023.png" alt="Tess">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Tess</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="dina_character_1769624516581.png" alt="Dina">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Dina</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="tommy_character_1769624568572.png" alt="Tommy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Tommy Miller</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="marlene_character_1769623591714.png" alt="Marlene">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Marlene</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="jesse_character_1769624541905.png" alt="Jesse">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Jesse</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="bill_character_1769623622794.png" alt="Bill">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Bill</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="lev_character_1769624682868.png" alt="Lev">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Lev</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="henry_character_1769623657796.png" alt="Henry">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Henry</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="yara_character_1769624708259.png" alt="Yara">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Yara</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="sam_character_1769623687731.png" alt="Sam">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Sam</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="owen_character_1769624595640.png" alt="Owen">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Owen Moore</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="manny_character_1769624620290.png" alt="Manny">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Manny Alvarez</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="david_character_1769623713583.png" alt="David">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">David</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section class="videos" id="videos">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">VIDEOLAR</span>
+                <h2 class="section-title">Trailerlar & Gameplay</h2>
+                <p class="section-description">
+                    The Last of Us dunyosining eng yaxshi videolarini tomosha qiling
+                </p>
+            </div>
+
+            <!-- Video Categories Tabs -->
+            <div class="video-tabs">
+                <button class="video-tab active" data-category="all">Hammasi</button>
+                <button class="video-tab" data-category="trailers">Trailerlar</button>
+                <button class="video-tab" data-category="gameplay">Gameplay</button>
+                <button class="video-tab" data-category="hbo">HBO Serial</button>
+            </div>
+
+            <div class="videos-grid">
+                <!-- Trailer 1 - Part I -->
+                <div class="video-card" data-category="trailers">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/W01L70IGBgE"
+                            title="The Last of Us Part I - Launch Trailer" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                        <div class="video-play-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">The Last of Us Part I - Launch Trailer</h3>
+                        <span class="video-category-tag">Trailer</span>
+                        <p class="video-description">PlayStation 5 uchun qayta yaratilgan klassik o'yin</p>
+                    </div>
+                </div>
+
+                <!-- Trailer 2 - Part II -->
+                <div class="video-card" data-category="trailers">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/vhII1qlcZ4E"
+                            title="The Last of Us Part II - Official Launch Trailer" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                        <div class="video-play-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">The Last of Us Part II - Launch Trailer</h3>
+                        <span class="video-category-tag">Trailer</span>
+                        <p class="video-description">Ellie'ning qasoslik sayohati boshlanadi</p>
+                    </div>
+                </div>
+
+                <!-- Trailer 3 - Remastered -->
+                <div class="video-card" data-category="trailers">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/CxVyuE2Nn_w"
+                            title="The Last of Us Part II Remastered Trailer" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                        <div class="video-play-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Part II Remastered Announcement</h3>
+                        <span class="video-category-tag">Trailer</span>
+                        <p class="video-description">PS5 uchun yangilangan versiya e'loni</p>
+                    </div>
+                </div>
+
+                <!-- Gameplay 1 -->
+                <div class="video-card" data-category="gameplay">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/btmN-bWwv0A" title="The Last of Us Part I - Gameplay"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                        <div class="video-play-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Part I - O'yin Namoyishi</h3>
+                        <span class="video-category-tag gameplay">Gameplay</span>
+                        <p class="video-description">Joel va Ellie'ning sarguzashtlari</p>
+                    </div>
+                </div>
+
+                <!-- Gameplay 2 -->
+                <div class="video-card" data-category="gameplay">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/Ism8US41KGc"
+                            title="The Last of Us Part II - State of Play" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                        <div class="video-play-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Part II - State of Play</h3>
+                        <span class="video-category-tag gameplay">Gameplay</span>
+                        <p class="video-description">O'yinning chuqur ko'rinishi</p>
+                    </div>
+                </div>
+
+                <!-- Gameplay 3 -->
+                <div class="video-card" data-category="gameplay">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/edYCtaNueQY"
+                            title="The Last of Us Part II - Combat Gameplay" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                        <div class="video-play-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Jang Sahnalari</h3>
+                        <span class="video-category-tag gameplay">Gameplay</span>
+                        <p class="video-description">Intensiv jang va yashirincha mexanikasi</p>
+                    </div>
+                </div>
+
+                <!-- HBO 1 -->
+                <div class="video-card" data-category="hbo">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/uLtkt8BonwM"
+                            title="The Last of Us HBO - Official Trailer" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                        <div class="video-play-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">HBO Serial - Rasmiy Trailer</h3>
+                        <span class="video-category-tag hbo">HBO</span>
+                        <p class="video-description">Pedro Pascal va Bella Ramsey bilan</p>
+                    </div>
+                </div>
+
+                <!-- HBO 2 -->
+                <div class="video-card" data-category="hbo">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/sa-TUpSx1JA"
+                            title="The Last of Us HBO Season 2 Teaser" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                        <div class="video-play-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">HBO Season 2 - Teaser</h3>
+                        <span class="video-category-tag hbo">HBO</span>
+                        <p class="video-description">Ikkinchi mavsum kutilmoqda</p>
+                    </div>
+                </div>
+
+                <!-- HBO 3 -->
+                <div class="video-card" data-category="hbo">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/OQWD5W3fpPM" title="Making of The Last of Us HBO"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                        <div class="video-play-overlay">
+                            <span class="play-icon">▶</span>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Serial Yaratilishi</h3>
+                        <span class="video-category-tag hbo">HBO</span>
+                        <p class="video-description">Sahna ortidagi ko'rinishlar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text">THE LAST OF US</span>
+                    <p class="footer-description">
+                        Post-apokaliptik dunyoda yashash uchun kurash.
+                        Naughty Dog tomonidan yaratilgan epik sarguzasht.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Tez Havolalar</h4>
+                        <a href="#home">Bosh Sahifa</a>
+                        <a href="#about">O'yin Haqida</a>
+                        <a href="#characters">Qahramonlar</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>O'yin</h4>
+                        <a href="#">PlayStation Store</a>
+                        <a href="#">PC Version</a>
+                        <a href="#">DLC</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Ijtimoiy Tarmoqlar</h4>
+                        <a href="#">Twitter</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Developer Credit Section -->
+            <div class="developer-credit">
+                <div class="developer-info">
+                    <span class="developer-label">💻 Sayt Yaratuvchisi</span>
+                    <h3 class="developer-name">Ravshanbekov Munisbek Murodbek O'g'li</h3>
+                    <p class="developer-role">Full-Stack Web Dasturchi</p>
+                    <div class="developer-skills">
+                        <span class="skill">JavaScript</span>
+                        <span class="skill">HTML5</span>
+                        <span class="skill">CSS3</span>
+                        <span class="skill">Node.js</span>
+                        <span class="skill">MongoDB</span>
+                        <span class="skill">Git</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Naughty Dog, LLC. Barcha huquqlar himoyalangan.</p>
+                <p>The Last of Us™ Sony Interactive Entertainment tovartilar belgisi.</p>
+                <p class="made-by">🚀 Yaratildi: <strong>Ravshanbekov Munisbek</strong> tomonidan</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
